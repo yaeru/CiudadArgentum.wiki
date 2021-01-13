@@ -35,6 +35,16 @@
 
 **Recompensa:** Desmaquillante gratis, tienda activada.
 
+## Ciudadela
+**Base:** Para entrar a la ciudadela se necesita el pase, pero además el Centurión requiere una foto de los muñequitos del Chavo. Se encuentra en el cuartel.
+
+**Recompensa:** Pasar libre a la ciudad. FALTA
+
+## El Escudo
+**Base:** Algo con René. Limpiar de fantasmas?
+
+**Recompensa:** FALTA
+
 
 
 
