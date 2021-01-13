@@ -9,6 +9,6 @@
 [Historia](Historia)
 
 # Misiones
-[Misiones Principales](Misiones)
+[Misiones Principales](Misiones#misiones-principales)
 
 [Misiones Secundarias](Misiones)
