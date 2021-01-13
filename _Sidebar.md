@@ -2,6 +2,8 @@
 ### [Inicio](Home)
 [Cómo funciona](Home#como-funciona)
 
+[Cómo funciona](#como-funciona)
+
 [Donaciones](Home#donaciones)
 
 [Versiones](Home#versiones)
