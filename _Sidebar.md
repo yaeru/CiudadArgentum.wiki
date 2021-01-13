@@ -1,9 +1,9 @@
 # Overview
-### [Historia](Historia)
+### [Inicio](wiki)
 
- [Examples](Examples)
+ [Como funciona](wiki#como-funciona)
 
- [Features](Features)
+ [Donaciones](wiki#donaciones)
 
 # Historia
 [Historia](Historia)
