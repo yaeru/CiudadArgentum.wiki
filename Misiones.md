@@ -10,16 +10,6 @@
 
 **Recompensa:** Batidos de lechuga congelada y monedas
 
-## Abonando ideas
-**Base:** El granjero Roberto necesita abono para sus campos, si la Party le trae bosta de caballo les dará una recompensa.
-
-**Recompensa:** Entrada al Museo
-
-## Caballito de Fuego
-**Base:** El criador perdió uno de sus caballos, parece que fue raptado. Ayuda a encontrarlo siguiendo el rastro de ectoplasma.
-
-**Recompensa:** Permiso para entrar a la ciudad.
-
 ## Abuela olvidadiza
 **Base:** La abuelita y su nieta quieren ver una función de teatro pero se olvidaron la entrada. Búscala en la ciudadela. Leopolda su cuñada te las dará.
 
@@ -46,7 +36,14 @@
 **Recompensa:** FALTA
 
 
-
-
-
 # Misiones Secundarias
+
+## Abonando ideas
+**Base:** El granjero Roberto necesita abono para sus campos, si la Party le trae bosta de caballo les dará una recompensa.
+
+**Recompensa:** Entrada al Museo
+
+## Caballito de Fuego
+**Base:** El criador perdió uno de sus caballos, parece que fue raptado. Ayuda a encontrarlo siguiendo el rastro de ectoplasma.
+
+**Recompensa:** Permiso para entrar a la ciudad.
