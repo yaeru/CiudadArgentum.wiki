@@ -7,10 +7,10 @@
 [Versiones](Home#versiones)
 
 # Personajes
-### [Personajes] (Personajes#personajes-principales)
-[Personajes Principales] (Personajes#personajes-principales)
+### [Personajes](Personajes#personajes-principales)
+[Personajes Principales](Personajes#personajes-principales)
 
-[Personajes Secundarios] (Personajes#personajes-secundarios)
+[Personajes Secundarios](Personajes#personajes-secundarios)
 
 # Historia
 ### [Historia](Historia)
