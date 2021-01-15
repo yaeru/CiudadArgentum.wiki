@@ -16,8 +16,13 @@
 # Historia
 ### [Historia](Historia)
 
+# Mapas
+# [Mapas](Mapas)
+# [Mapas](Mapas#el-mundo)
+
 # Misiones
-### [Misiones](Misiones)
+[Misiones](Misiones)
+
 [Misiones Principales](Misiones#misiones-principales)
 
 [Misiones Secundarias](Misiones#misiones-secundarias)
